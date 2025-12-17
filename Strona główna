@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SKXP GAMES</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #0f172a;
+      color: #e5e7eb;
+    }
+    header {
+      background: #020617;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+    main {
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      min-height:60vh;
+      gap:30px;
+      padding:20px;
+    }
+    main h2 {
+      font-size:1.6rem;
+    }
+    main p {
+      color:#94a3b8;
+      max-width:600px;
+      text-align:center;
+    }
+    .options {
+      display:flex;
+      flex-wrap:wrap;
+      gap:20px;
+      justify-content:center;
+    }
+    .option-card {
+      background:#020617;
+      padding:25px 30px;
+      border-radius:16px;
+      box-shadow:0 10px 20px rgba(0,0,0,0.3);
+      min-width:260px;
+      text-align:center;
+      text-decoration:none;
+      color:#e5e7eb;
+    }
+    .option-card p {
+      color:#94a3b8;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #020617;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎮 SKXP GAMES</h1>
+    <p>Witaj w świecie gier SKXP GAMES</p>
+  </header>
+
+  <main>
+    <h2>Wybierz, co chcesz zrobić</h2>
+    <p>Graj w gry stworzone w Scratchu lub sprawdź dodatki i kody do gier SKXP GAMES.</p>
+
+    <div class="options">
+      <a href="gry.html" class="option-card">
+        <h3>🎮 GRAJ W GRY</h3>
+        <p>Gry od SKXP GAMES</p>
+      </a>
+      <a href="sklep.html" class="option-card">
+        <h3>🛒 KUP DODATKI / KODY</h3>
+        <p>Do gier SKXP GAMES</p>
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 SKXP GAMES
+  </footer>
+</body>
+</html>
